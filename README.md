@@ -44,8 +44,8 @@ Donanım ile yazılımın buluştuğu işleri seviyorum: DIY CNC makineleri yap�
 
 ## 📊 GitHub İstatistikleri
 
-![GitHub istatistikleri](https://github-readme-stats.vercel.app/api?username=TRcloud&show_icons=true&theme=tokyonight&locale=tr)
-![En çok kullanılan diller](https://github-readme-stats.vercel.app/api/top-langs/?username=TRcloud&layout=compact&theme=tokyonight&locale=tr)
+![GitHub istatistikleri](https://github-stats-extended.vercel.app/api?username=TRcloud&show_icons=true&theme=tokyonight&locale=tr)
+![En çok kullanılan diller](https://github-stats-extended.vercel.app/api/top-langs/?username=TRcloud&layout=compact&theme=tokyonight&locale=tr)
 
 ## 📫 İletişim
 
