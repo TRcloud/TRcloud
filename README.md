@@ -1,17 +1,25 @@
-# Merhaba, ben Ali 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ali&fontSize=70&desc=TRcloud&descAlignY=65" width="100%" />
 
-**Mühendislik öğrencisi · Maker · Geliştirici** | 📍 Konya, Türkiye
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=M%C3%BChendislik+%C3%96%C4%9Frencisi;Maker+%26+Geli%C5%9Ftirici;CNC%2C+PCB+ve+Rust" alt="Mühendislik öğrencisi, maker ve geliştirici" />
+</p>
 
-Donanım ile yazılımın buluştuğu işleri seviyorum: DIY CNC makineleri yapıyor, PCB tasarlıyor, web uygulamaları ve sistem araçları geliştiriyorum.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
 
-> 🇬🇧 Engineering student, maker and developer from Konya, Turkey. I build DIY CNC machines, design PCBs, and develop web apps and system tools.
+## 👨‍💻 Ben Kimim?
 
-## 🔭 Şu Sıralar
+```yaml
+isim: Ali
+konum: Konya, Türkiye
+rol: [Mühendislik Öğrencisi, Maker, Geliştirici]
+uzerinde_calistigim:
+  - DIY CNC gravür makinesi (Arduino UNO, CNC Shield V3.0, A4988)
+  - 30V 5A masaüstü güç kaynağı
+  - Full-stack web uygulamaları
+ogreniyorum: Rust
+```
 
-- 🔧 **DIY CNC gravür makinesi** (Arduino UNO, CNC Shield V3.0, A4988)
-- ⚡ **30V 5A masaüstü güç kaynağı** tasarımı
-- 🦀 Daha kararlı bir CNC kontrol yazılımı için **Rust** öğreniyorum
-- 🌐 Full-stack web uygulamaları ve veritabanları
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
 
 ## 📦 Projelerim
 
@@ -23,24 +31,13 @@ Donanım ile yazılımın buluştuğu işleri seviyorum: DIY CNC makineleri yap�
 
 ## 🛠️ Teknolojiler ve Araçlar
 
-**Yazılım**
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Web ve Bulut**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-**Donanım ve Tasarım**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
-![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-DA291C?style=for-the-badge)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,cs,ts,html,docker,supabase,vercel,arduino" alt="Rust, C++, C#, TypeScript, HTML, Docker, Supabase, Vercel, Arduino" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
+  <img src="https://img.shields.io/badge/SOLIDWORKS-DA291C?style=for-the-badge" alt="SOLIDWORKS" />
+</p>
 
 ## 📊 GitHub İstatistikleri
 
@@ -50,3 +47,9 @@ Donanım ile yazılımın buluştuğu işleri seviyorum: DIY CNC makineleri yap�
 ## 📫 İletişim
 
 GitHub: [@TRcloud](https://github.com/TRcloud)
+
+## 🏙️ 3D Katkı Grafiği
+
+![3D katkı grafiği](./profile-3d-contrib/profile-night-rainbow.svg)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
