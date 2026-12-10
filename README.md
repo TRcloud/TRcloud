@@ -6,28 +6,30 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
 
-## 👨‍💻 Ben Kimim?
-
-```yaml
-isim: Ali
-konum: Konya, Türkiye
-rol: [Mühendislik Öğrencisi, Maker, Geliştirici]
-uzerinde_calistigim:
-  - DIY CNC gravür makinesi (Arduino UNO, CNC Shield V3.0, A4988)
-  - 30V 5A masaüstü güç kaynağı
-  - Full-stack web uygulamaları
-ogreniyorum: Rust
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
-
 ## 📦 Projelerim
 
-| Proje | Açıklama | Dil |
-|---|---|---|
-| [Index_Calculator](https://github.com/TRcloud/Index_Calculator) | Beden Kitle İndeksi hesaplayıcı | HTML |
-| [MuzikUSBYoneticisi](https://github.com/TRcloud/MuzikUSBYoneticisi) | Müzik USB yöneticisi | C# |
-| [KickVOD](https://github.com/TRcloud/KickVOD) | Kick VOD aracı | C# |
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>⚖️ Index Calculator</h3>
+<p>Beden Kitle İndeksi hesaplayıcı</p>
+<p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML" /></p>
+<a href="https://github.com/TRcloud/Index_Calculator"><img src="https://img.shields.io/badge/Projeye_Git-181717?style=for-the-badge&logo=github" alt="Index_Calculator deposu" /></a>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🎵 Müzik USB Yöneticisi</h3>
+<p>USB’deki müzikler için yönetim aracı</p>
+<p><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" /></p>
+<a href="https://github.com/TRcloud/MuzikUSBYoneticisi"><img src="https://img.shields.io/badge/Projeye_Git-181717?style=for-the-badge&logo=github" alt="MuzikUSBYoneticisi deposu" /></a>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🎬 KickVOD</h3>
+<p>Kick VOD aracı</p>
+<p><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" /></p>
+<a href="https://github.com/TRcloud/KickVOD"><img src="https://img.shields.io/badge/Projeye_Git-181717?style=for-the-badge&logo=github" alt="KickVOD deposu" /></a>
+</td>
+</tr>
+</table>
 
 ## 🛠️ Teknolojiler ve Araçlar
 
