@@ -14,7 +14,6 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
-  <img src="https://img.shields.io/badge/SOLIDWORKS-DA291C?style=for-the-badge" alt="SOLIDWORKS" />
 </p>
 
 ## 📊 GitHub İstatistikleri
