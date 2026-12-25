@@ -1,0 +1,59 @@
+name: Repoları Otomatik Güncelle
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Her gün gece 00:00'da (UTC) otomatik çalışır
+  workflow_dispatch:    # Tek tıkla çalıştırmak için
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu çek
+        uses: actions/checkout@v4
+
+      - name: README tablosunu güncelle
+        shell: python3 {0}
+        run: |
+          import json, re, urllib.parse, urllib.request
+
+          USERNAME = "TRcloud"
+          IGNORE = {USERNAME.lower()}
+
+          # Mevcut şık görünümün birebir korunacağı özel ayarlar
+          CUSTOM_ORDER = [
+              "QuietCut",
+              "CNC",
+              "MuzikUSBYoneticisi",
+              "KickVOD",
+              "Index_Calculator",
+          ]
+
+          CUSTOM = {
+              "QuietCut": {
+                  "title": "✂️ QuietCut",
+                  "desc": "Sessizlikleri elle kesmeye son! Auto silence cutter for FilmCraft. Videonu sürükle, bas, chill. ☕",
+                  "badges": '<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" /> <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square" alt=".NET 10" />',
+              },
+              "CNC": {
+                  "title": "🛠️ CNC",
+                  "desc": "CNC projesi",
+                  "badges": '<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />',
+              },
+              "MuzikUSBYoneticisi": {
+                  "title": "🎵 Müzik USB Yöneticisi",
+                  "desc": "USB’deki müzikler için yönetim aracı",
+                  "badges": '<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />',
+              },
+              "KickVOD": {
+                  "title": "🎬 KickVOD",
+                  "desc": "Kick VOD aracı",
+                  "badges": '<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />',
+              },
+              "Index_Calculator": {
+                  "title": "⚖️ Index Calculator",
+                  "desc": "Beden Kitle İndeksi hesaplayıcı",
+                  "badges": '<img src="
