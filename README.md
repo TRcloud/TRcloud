@@ -1,9 +1,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ali&fontSize=70&desc=TRcloud&descAlignY=65" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=M%C3%BChendislik+%C3%96%C4%9Frencisi;Maker+%26+Geli%C5%9Ftirici;CNC%2C+PCB+ve+Rust" alt="Elektronik Teknisyeni, maker ve geliştirici" />
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
 
 ## 📦 Projelerim
