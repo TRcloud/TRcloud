@@ -2,8 +2,8 @@ name: Repoları Otomatik Güncelle
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Her gün gece 00:00'da (UTC) otomatik çalışır
-  workflow_dispatch:    # Tek tıkla çalıştırmak için
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,7 +23,6 @@ jobs:
           USERNAME = "TRcloud"
           IGNORE = {USERNAME.lower()}
 
-          # Mevcut şık görünümün birebir korunacağı özel ayarlar
           CUSTOM_ORDER = [
               "QuietCut",
               "CNC",
@@ -56,4 +55,89 @@ jobs:
               "Index_Calculator": {
                   "title": "⚖️ Index Calculator",
                   "desc": "Beden Kitle İndeksi hesaplayıcı",
-                  "badges": '<img src="
+                  "badges": '<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML" />',
+              },
+          }
+
+          req = urllib.request.Request(
+              f"https://api.github.com/users/{USERNAME}/repos?sort=updated&per_page=100",
+              headers={"User-Agent": "github-actions-readme-updater"}
+          )
+          with urllib.request.urlopen(req) as resp:
+              repos = json.loads(resp.read().decode("utf-8"))
+
+          repos = [
+              r for r in repos
+              if not r["fork"] and not r["private"] and r["name"].lower() not in IGNORE
+          ]
+
+          order_map = {name: idx for idx, name in enumerate(CUSTOM_ORDER)}
+          repos.sort(key=lambda r: (order_map.get(r["name"], 999), r["name"].lower()))
+
+          lang_colors = {
+              "C#": "512BD4",
+              "JavaScript": "F7DF1E",
+              "TypeScript": "3178C6",
+              "HTML": "E34F26",
+              "CSS": "1572B6",
+              "Python": "3776AB",
+              "Rust": "000000",
+              "C++": "00599C",
+              "C": "A8B9CC",
+          }
+
+          lines = ["<table>"]
+          for i in range(0, len(repos), 3):
+              chunk = repos[i:i+3]
+              lines.append("<tr>")
+              for r in chunk:
+                  name = r["name"]
+                  url = r["html_url"]
+
+                  if name in CUSTOM:
+                      title = CUSTOM[name]["title"]
+                      desc = CUSTOM[name]["desc"]
+                      badges = CUSTOM[name]["badges"]
+                  else:
+                      title = name
+                      desc = (r.get("description") or "Açıklama eklenmemiş.").replace("<", "&lt;").replace(">", "&gt;")
+                      lang = r.get("language") or "Diğer"
+                      color = lang_colors.get(lang, "555555")
+                      lang_encoded = urllib.parse.quote(lang)
+                      text_color = "&logoColor=black" if lang == "JavaScript" else ""
+                      badges = f'<img src="https://img.shields.io/badge/{lang_encoded}-{color}?style=flat-square{text_color}" alt="{lang}" />'
+
+                  lines.append('<td width="33%" align="center" valign="top">')
+                  lines.append(f"<h3>{title}</h3>")
+                  lines.append(f"<p>{desc}</p>")
+                  lines.append(f"<p>{badges}</p>")
+                  lines.append(f'<a href="{url}"><img src="https://img.shields.io/badge/Projeye_Git-181717?style=for-the-badge&logo=github" alt="{name} deposu" /></a>')
+                  lines.append("</td>")
+
+              for _ in range(3 - len(chunk)):
+                  lines.append('<td width="33%" align="center" valign="top"></td>')
+              lines.append("</tr>")
+          lines.append("</table>")
+
+          table_html = "\n".join(lines)
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          new_content = re.sub(
+              r"<!-- REPOS:START -->.*?<!-- REPOS:END -->",
+              f"<!-- REPOS:START -->\n{table_html}\n<!-- REPOS:END -->",
+              content,
+              flags=re.DOTALL,
+          )
+
+          if new_content != content:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(new_content)
+
+      - name: Değişiklik varsa commit ve push yap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "chore: repolar otomatik güncellendi" && git push)
